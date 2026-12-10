@@ -8,6 +8,7 @@
   <meta name="theme-color" content="#F6F2E7">
   <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="css/style.css">
+  <script src="js/slideshow.js" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#inhalt">Zum Inhalt springen</a>
@@ -34,10 +35,26 @@
       </section>
 
       <section class="section feature" aria-labelledby="caesar">
+        <!-- Diashow: js/slideshow.js steuert Wechsel, Pause und Pfeile. Ohne JavaScript läuft eine reine CSS-Diashow (ohne Pfeile).
+             Neue Fotos: in img/caesar/ als -800.jpg und -1200.jpg (4:3) ablegen, hier einfügen und für die CSS-Variante style.css (Anzahl/Dauer) anpassen. -->
+        <div class="slideshow" tabindex="0" role="region" aria-label="Produktfotos des Caesar-Messerblocks">
+          <img src="img/caesar/01-marmor-1200.jpg" srcset="img/caesar/01-marmor-800.jpg 800w, img/caesar/01-marmor-1200.jpg 1200w" sizes="(min-width: 48em) 42rem, 100vw" width="1200" height="900" alt="Caesar-Messerblock in Marmor-Optik mit drei Steakmessern">
+          <img src="img/caesar/02-farbvarianten-1200.jpg" srcset="img/caesar/02-farbvarianten-800.jpg 800w, img/caesar/02-farbvarianten-1200.jpg 1200w" sizes="(min-width: 48em) 42rem, 100vw" width="1200" height="900" loading="lazy" alt="Drei Caesar-Büsten nebeneinander in Marmor-Optik, Cremeweiß und Schwarz">
+          <img src="img/caesar/03-jade-1200.jpg" srcset="img/caesar/03-jade-800.jpg 800w, img/caesar/03-jade-1200.jpg 1200w" sizes="(min-width: 48em) 42rem, 100vw" width="1200" height="900" loading="lazy" alt="Caesar-Messerblock in Cremeweiß mit drei Steakmessern">
+          <img src="img/caesar/04-schwarz-schraeg-1200.jpg" srcset="img/caesar/04-schwarz-schraeg-800.jpg 800w, img/caesar/04-schwarz-schraeg-1200.jpg 1200w" sizes="(min-width: 48em) 42rem, 100vw" width="1200" height="900" loading="lazy" alt="Schwarze Caesar-Büste schräg von der Seite, mit Messerschlitzen in der Schulter">
+          <img src="img/caesar/05-unterseite-1200.jpg" srcset="img/caesar/05-unterseite-800.jpg 800w, img/caesar/05-unterseite-1200.jpg 1200w" sizes="(min-width: 48em) 42rem, 100vw" width="1200" height="900" loading="lazy" alt="Unterseite des Messerblocks mit vier Filzgleitern und eingeprägtem Formkant-Logo">
+          <img src="img/caesar/06-schwarz-studio-1200.jpg" srcset="img/caesar/06-schwarz-studio-800.jpg 800w, img/caesar/06-schwarz-studio-1200.jpg 1200w" sizes="(min-width: 48em) 42rem, 100vw" width="1200" height="900" loading="lazy" alt="Caesar-Messerblock in Schwarz mit drei Steakmessern">
+          <!-- Pfeile werden von js/slideshow.js eingeblendet; ohne JavaScript bleiben sie verborgen -->
+          <button class="slideshow-prev" type="button" aria-label="Vorheriges Bild" hidden>
+            <svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" focusable="false"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </button>
+          <button class="slideshow-next" type="button" aria-label="Nächstes Bild" hidden>
+            <svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" focusable="false"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </button>
+        </div>
         <h2 id="caesar">Der Caesar-Messerblock</h2>
-        <!-- TODO: Produktfoto als img/caesar.jpg einfügen, mit sinnvollem alt-Text, Breite 100 %, loading="lazy" -->
         <p>Eine Büste von Julius Caesar, die deine Steakmesser trägt. Gedruckt in Aachen, von Hand kontrolliert und sorgfältig verpackt.</p>
-        <p><a class="button" href="https://www.etsy.com/shop/FormkantStudio" rel="noopener noreferrer">Im Etsy-Shop ansehen</a></p>
+        <p><a class="button" href="https://www.etsy.com/listing/4634016322" rel="noopener noreferrer">Im Etsy-Shop ansehen</a></p>
       </section>
 
       <section class="section" aria-labelledby="ueber">

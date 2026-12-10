@@ -1,2 +1,5 @@
 # Arbeitsdateien, die nicht auf die Website gehören
 formkant_*.png
+
+# Original-Produktfotos (gross); auf der Website werden die verkleinerten Versionen aus img/caesar/ genutzt
+/[0-9]*_*.jpg

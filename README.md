@@ -1,6 +1,6 @@
 # Formkant – statische Website (formkant.de)
 
-Reines HTML5 + CSS. Kein JavaScript, keine Cookies, keine externen Ressourcen.
+HTML5 + CSS, dazu ein kleines eigenes Skript für die Diashow (`js/slideshow.js`). Keine Cookies, kein Speicher im Browser, keine externen Ressourcen.
 Gehostet mit **GitHub Pages** (Repository `Johann-11/formkant`), Domain `formkant.de` bei **GoDaddy**.
 
 ## Dateien
@@ -13,7 +13,9 @@ Gehostet mit **GitHub Pages** (Repository `Johann-11/formkant`), Domain `formkan
 | `datenschutz-social-media.html` | Datenschutzerklärung für die Profile bei Instagram und TikTok (selbst formuliert) – im Profil-Bio verlinken |
 | `404.html` | Fehlerseite (nutzt absolute Pfade, wirkt daher nur auf dem Server gestylt) |
 | `css/style.css` | gemeinsames Stylesheet |
+| `js/slideshow.js` | Diashow auf der Startseite: automatischer Wechsel, Pause bei Mauszeiger/Fokus, Pfeile und Punkte. Ohne JavaScript läuft eine CSS-Diashow ohne Pfeile |
 | `img/logo.svg`, `img/favicon.svg` | Logo und Favicon |
+| `img/caesar/` | Produktfotos für die Diashow auf der Startseite, je 800 und 1200 px breit (4:3, ohne Metadaten). Die Originale im Hauptordner (`01_…jpg` usw.) werden nicht hochgeladen |
 | `.htaccess` | Nur für Apache-Hosting. Wird von GitHub Pages ignoriert (HTTPS, www-Umleitung und 404 erledigt GitHub selbst) |
 | `robots.txt` | erlaubt Indexierung |
 | `.gitignore` | hält Arbeitsdateien (`formkant_*.png`) aus dem Repository |
@@ -54,4 +56,3 @@ Gehostet mit **GitHub Pages** (Repository `Johann-11/formkant`), Domain `formkan
 | `impressum.html` | Telefon | Bewusst weggelassen (keine private Nummer). Für Fernabsatz über Etsy eine Zweitnummer besorgen und dort bzw. hier eintragen |
 | `datenschutz.html` | Ergänzte Abschnitte | USA-Übermittlung, Gmail, Etsy/Instagram-Links, Hosting-Satz selbst formuliert – prüfen lassen |
 | `datenschutz-social-media.html` | Ganze Seite | Selbst formuliert – prüfen lassen. TikTok: Profil-Link ergänzen, sobald vorhanden |
-| `index.html` | `<!-- TODO: Produktfoto … -->` | Produktfoto `img/caesar.jpg` mit alt-Text, Breite 100 %, `loading="lazy"` |
