@@ -3,3 +3,4 @@ formkant_*.png
 
 # Original-Produktfotos (gross); auf der Website werden die verkleinerten Versionen aus img/caesar/ genutzt
 /[0-9]*_*.jpg
+/Gemini_Generated_Image_*.jpeg
