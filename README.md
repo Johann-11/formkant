@@ -11,7 +11,7 @@ Gehostet mit **GitHub Pages** (Repository `Johann-11/formkant`), Domain `formkan
 | `impressum.html` | Impressum (§ 5 DDG) |
 | `datenschutz.html` | Datenschutzerklärung (eRecht24-Generator) |
 | `datenschutz-social-media.html` | Datenschutzerklärung für die Profile bei Instagram und TikTok (selbst formuliert) – im Profil-Bio verlinken |
-| `gewinnspiel.html` | Teilnahmebedingungen Instagram-Gewinnspiel (13.–20.12.2026), erreichbar unter formkant.de/gewinnspiel. Nicht im Footer verlinkt, wird im Instagram-Beitrag verlinkt |
+| `gewinnspiel.html` | Teilnahmebedingungen Instagram-Gewinnspiel (13.–20.12.2026), erreichbar unter formkant.de/gewinnspiel. Verlinkt im Footer aller Seiten und als Hinweis-Kasten auf der Startseite (Abschnitt „Folge Formkant“). Nach Ende des Gewinnspiels den Kasten in index.html entfernen; Footer-Link und Seite können bis nach dem Versand des Gewinns bleiben |
 | `404.html` | Fehlerseite (nutzt absolute Pfade, wirkt daher nur auf dem Server gestylt) |
 | `css/style.css` | gemeinsames Stylesheet |
 | `js/slideshow.js` | Diashow auf der Startseite: automatischer Wechsel, Pause bei Mauszeiger/Fokus, Pfeile und Punkte. Ohne JavaScript läuft eine CSS-Diashow ohne Pfeile |

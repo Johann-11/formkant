@@ -499,6 +499,15 @@ address {
   }
 }
 
+/* Hinweis-Kasten (z. B. Gewinnspiel) */
+.notice {
+  margin-top: 1.25rem;
+  padding: 1rem 1.25rem;
+  background: var(--paper);
+  border: 1px solid var(--line);
+  border-left: 3px solid var(--gold);
+}
+
 /* Kontakt: E-Mail-Adresse groß */
 .mail {
   display: inline-block;
