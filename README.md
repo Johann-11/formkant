@@ -7,11 +7,11 @@ Gehostet mit **GitHub Pages** (Repository `Johann-11/formkant`), Domain `formkan
 
 | Datei | Zweck |
 |---|---|
-| `index.html` | Startseite |
+| `index.html` | Startseite als Schaufenster für den Caesar-Messerblock: Diashow, Preis, Buttons „Bei Etsy kaufen“ / „Bei eBay kaufen“, Vorteile, Farben, Kaufbox (`#kaufen`). Preis bei Änderungen auf Etsy/eBay an zwei Stellen anpassen |
 | `impressum.html` | Impressum (§ 5 DDG) |
 | `datenschutz.html` | Datenschutzerklärung (eRecht24-Generator) |
 | `datenschutz-social-media.html` | Datenschutzerklärung für die Profile bei Instagram und TikTok (selbst formuliert) – im Profil-Bio verlinken |
-| `gewinnspiel.html` | Teilnahmebedingungen Instagram-Gewinnspiel (13.–20.12.2026), erreichbar unter formkant.de/gewinnspiel. Verlinkt im Footer aller Seiten und als Hinweis-Kasten auf der Startseite (Abschnitt „Folge Formkant“). Nach Ende des Gewinnspiels den Kasten in index.html entfernen; Footer-Link und Seite können bis nach dem Versand des Gewinns bleiben |
+| `gewinnspiel.html` | Teilnahmebedingungen Instagram-Gewinnspiel (13.–20.12.2026), erreichbar unter formkant.de/gewinnspiel. Verlinkt im Footer aller Seiten (der Hinweis-Kasten auf der Startseite ist entfernt). Footer-Link und Seite können bis nach dem Versand des Gewinns bleiben |
 | `404.html` | Fehlerseite (nutzt absolute Pfade, wirkt daher nur auf dem Server gestylt) |
 | `css/style.css` | gemeinsames Stylesheet |
 | `js/slideshow.js` | Diashow auf der Startseite: automatischer Wechsel, Pause bei Mauszeiger/Fokus, Pfeile und Punkte. Ohne JavaScript läuft eine CSS-Diashow ohne Pfeile |
@@ -41,7 +41,7 @@ Gehostet mit **GitHub Pages** (Repository `Johann-11/formkant`), Domain `formkan
 
 - [x] Platzhalter in Impressum und Datenschutz ersetzt
 - [x] Datenschutzerklärung aus Generator eingebaut (Hoster GitHub)
-- [x] Datenschutz: Abschnitte zu USA-Übermittlung (GitHub), Gmail und Etsy/Instagram-Links ergänzt (selbst formuliert, im Code markiert)
+- [x] Datenschutz: Abschnitte zu USA-Übermittlung (GitHub), Gmail und Etsy/eBay/Instagram-Links ergänzt (selbst formuliert, im Code markiert)
 - [x] Wirtschafts-Identifikationsnummer im Impressum
 - [x] Hosting-Absatz angepasst (kein AV-Vertrag mit GitHub)
 - [x] Datenschutzerklärung für Social-Media-Profile angelegt und im Footer verlinkt
@@ -55,5 +55,5 @@ Gehostet mit **GitHub Pages** (Repository `Johann-11/formkant`), Domain `formkan
 | Datei | Punkt | Beschreibung |
 |---|---|---|
 | `impressum.html` | Telefon | Bewusst weggelassen (keine private Nummer). Für Fernabsatz über Etsy eine Zweitnummer besorgen und dort bzw. hier eintragen |
-| `datenschutz.html` | Ergänzte Abschnitte | USA-Übermittlung, Gmail, Etsy/Instagram-Links, Hosting-Satz selbst formuliert – prüfen lassen |
+| `datenschutz.html` | Ergänzte Abschnitte | USA-Übermittlung, Gmail, Etsy/eBay/Instagram-Links, Hosting-Satz selbst formuliert – prüfen lassen |
 | `datenschutz-social-media.html` | Ganze Seite | Selbst formuliert – prüfen lassen. TikTok: Profil-Link ergänzen, sobald vorhanden |
