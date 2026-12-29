@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Caesar-Messerblock aus dem 3D-Druck – Formkant</title>
-  <meta name="description" content="Der Caesar-Messerblock von Formkant: eine Büste von Julius Caesar, die deine Steakmesser trägt. Handgefertigt in Aachen, in drei Farben. Jetzt bei Etsy oder eBay kaufen.">
+  <meta name="description" content="Der Caesar-Messerblock von Formkant: eine Büste von Julius Caesar, die deine Steakmesser trägt. Handgefertigt in Aachen, in drei Farben, kostenloser Versand innerhalb Deutschlands. Jetzt bei Etsy oder eBay kaufen.">
   <meta name="theme-color" content="#F6F2E7">
   <link rel="canonical" href="https://formkant.de/">
 
@@ -26,6 +26,11 @@
 </head>
 <body class="page-shop">
   <a class="skip-link" href="#inhalt">Zum Inhalt springen</a>
+
+  <!-- Hinweisleiste: nur wahre Angaben (Versand kostenlos in DE, Lieferzeit laut Angaben von Formkant) -->
+  <div class="promo-bar">
+    <p><strong>Kostenloser Versand</strong> innerhalb Deutschlands <span aria-hidden="true">·</span> Lieferung in ca. 3–4 Werktagen</p>
+  </div>
 
   <header class="site-header">
     <div class="wrap wrap--wide header-bar">
@@ -70,8 +75,22 @@
           <p class="lead">Eine Büste von Julius Caesar, die deine Steakmesser trägt.</p>
           <p>Kein gewöhnlicher Messerblock, sondern ein Stück Geschichte auf deiner Arbeitsplatte. Gedruckt in Aachen, von Hand kontrolliert und sorgfältig verpackt.</p>
 
+          <!-- Aufklappbare Details (HTML details/summary, funktioniert ohne JavaScript) -->
+          <details class="more">
+            <summary>Mehr anzeigen: Welche Messer passen?</summary>
+            <div class="more__body">
+              <p>Die Schlitze sind <strong>26 × 2,7 mm</strong> groß und für schlanke Klingen gedacht.</p>
+              <dl class="spec-list">
+                <div><dt>Klingenbreite</dt><dd>bis ca. 25 mm</dd></div>
+                <div><dt>Klingenstärke</dt><dd>bis ca. 2,5 mm</dd></div>
+                <div><dt>Anzahl</dt><dd>bis zu 6 Steakmesser</dd></div>
+              </dl>
+              <p class="more__note">Messer sind nicht im Lieferumfang enthalten.</p>
+            </div>
+          </details>
+
           <!-- Preis: bei Preisänderung hier und im Abschnitt "kaufen" unten anpassen (gewinnspiel.html nennt bewusst den Wert zum Zeitpunkt des Gewinnspiels) -->
-          <p class="price"><span class="price__amount">54,99&nbsp;€</span> <span class="price__note">Endpreis, zzgl. Versand. Messer nicht im Lieferumfang. Gemäß §&nbsp;19 UStG wird keine Umsatzsteuer ausgewiesen.</span></p>
+          <p class="price"><span class="price__amount">54,99&nbsp;€</span> <span class="price__badge">Versandkostenfrei</span> <span class="price__note">Endpreis inkl. Versand innerhalb Deutschlands. Messer nicht im Lieferumfang. Gemäß §&nbsp;19 UStG wird keine Umsatzsteuer ausgewiesen.</span></p>
 
           <div class="buy-buttons">
             <a class="button" href="https://www.etsy.com/listing/4634016322" rel="noopener noreferrer">Bei Etsy kaufen</a>
@@ -81,7 +100,8 @@
           <ul class="checklist">
             <li>Platz für bis zu 6 Steakmesser (Messer nicht enthalten)</li>
             <li>In Marmor-Weiß, Jade-Weiß oder Schwarz</li>
-            <li>Versand aus Deutschland</li>
+            <li><strong>Kostenloser Versand</strong> innerhalb Deutschlands</li>
+            <li>Lieferung in ca. 3–4 Werktagen</li>
           </ul>
         </div>
 
@@ -150,6 +170,7 @@
         <p class="eyebrow eyebrow--center eyebrow--light">Schicht für Schicht Geschichte</p>
         <h2 id="geschenk">Ein Geschenk mit Geschichte</h2>
         <p class="lead">Für alle, die gern kochen, und für alle, die Rom lieben. Ein Geschenk, das nicht in der Schublade verschwindet.</p>
+        <p><a class="button button--light" href="#kaufen">Als Geschenk bestellen</a></p>
       </div>
     </section>
 
@@ -167,11 +188,16 @@
       <div class="wrap">
         <div class="buy-box">
           <h2 id="kaufen-titel">Hol dir Caesar in deine Küche</h2>
-          <p class="price price--center"><span class="price__amount">54,99&nbsp;€</span> <span class="price__note">Endpreis, zzgl. Versand. Messer nicht im Lieferumfang. Gemäß §&nbsp;19 UStG wird keine Umsatzsteuer ausgewiesen.</span></p>
+          <p class="price price--center"><span class="price__amount">54,99&nbsp;€</span> <span class="price__badge">Versandkostenfrei</span> <span class="price__note">Endpreis inkl. Versand innerhalb Deutschlands. Messer nicht im Lieferumfang. Gemäß §&nbsp;19 UStG wird keine Umsatzsteuer ausgewiesen.</span></p>
           <div class="buy-buttons buy-buttons--center">
             <a class="button" href="https://www.etsy.com/listing/4634016322" rel="noopener noreferrer">Bei Etsy kaufen</a>
             <a class="button button--secondary" href="https://www.ebay.de/itm/366889269082" rel="noopener noreferrer">Bei eBay kaufen</a>
           </div>
+          <ol class="steps">
+            <li><strong>Farbe wählen</strong> Marmor-Weiß, Jade-Weiß oder Schwarz</li>
+            <li><strong>Bestellen</strong> bequem über Etsy oder eBay</li>
+            <li><strong>Auspacken</strong> kostenlos geliefert in ca. 3–4 Werktagen</li>
+          </ol>
           <p class="buy-box__hint">Bestellung, Bezahlung und Versand laufen über Etsy bzw. eBay.</p>
         </div>
       </div>

@@ -7,7 +7,7 @@ Gehostet mit **GitHub Pages** (Repository `Johann-11/formkant`), Domain `formkan
 
 | Datei | Zweck |
 |---|---|
-| `index.html` | Startseite als Schaufenster für den Caesar-Messerblock: Diashow, Preis, Buttons „Bei Etsy kaufen“ / „Bei eBay kaufen“, Vorteile, Farben, Kaufbox (`#kaufen`). Preis bei Änderungen auf Etsy/eBay an zwei Stellen anpassen |
+| `index.html` | Startseite als Schaufenster für den Caesar-Messerblock: Diashow, Preis, Buttons „Bei Etsy kaufen“ / „Bei eBay kaufen“, Vorteile, Farben, „Mehr anzeigen“ mit Messergrößen, Hinweisleiste „Kostenloser Versand“, Kaufbox mit 3 Schritten (`#kaufen`). Preis bei Änderungen auf Etsy/eBay an zwei Stellen anpassen |
 | `impressum.html` | Impressum (§ 5 DDG) |
 | `datenschutz.html` | Datenschutzerklärung (eRecht24-Generator) |
 | `datenschutz-social-media.html` | Datenschutzerklärung für die Profile bei Instagram und TikTok (selbst formuliert) – im Profil-Bio verlinken |

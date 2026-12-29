@@ -890,6 +890,188 @@ address {
   font-size: 0.875rem;
 }
 
+/* --- Hinweisleiste ganz oben (kostenloser Versand) --- */
+.promo-bar {
+  background: var(--navy);
+  color: var(--creme);
+  text-align: center;
+  font-size: 0.8125rem;
+  letter-spacing: 0.04em;
+  padding: 0.55rem var(--gutter);
+}
+
+.promo-bar p {
+  margin: 0;
+}
+
+/* --- Badge neben dem Preis --- */
+.price__badge {
+  align-self: center;
+  padding: 0.3rem 0.65rem;
+  border: 1px solid var(--gold);
+  background: var(--paper);
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+/* --- Aufklappbare Details "Mehr anzeigen" --- */
+.more {
+  margin: 1.25rem 0 0;
+  border: 1px solid var(--line);
+  background: var(--paper);
+}
+
+.more summary {
+  position: relative;
+  padding: 0.8rem 2.75rem 0.8rem 1rem;
+  font-size: 0.9375rem;
+  font-weight: 600;
+  cursor: pointer;
+  list-style: none;
+}
+
+.more summary::-webkit-details-marker {
+  display: none;
+}
+
+/* Plus-Zeichen, wird beim Öffnen zum Minus */
+.more summary::before,
+.more summary::after {
+  content: "";
+  position: absolute;
+  right: 1rem;
+  top: 50%;
+  width: 0.875rem;
+  height: 2px;
+  background: var(--gold);
+}
+
+.more summary::after {
+  transform: rotate(90deg);
+  transition: transform 0.2s ease;
+}
+
+.more[open] summary::after {
+  transform: rotate(0deg);
+}
+
+.more summary:hover {
+  text-decoration: underline;
+  text-decoration-color: var(--gold);
+  text-underline-offset: 0.25em;
+}
+
+.more summary:focus-visible {
+  outline: 3px solid var(--navy);
+  outline-offset: 2px;
+}
+
+.more__body {
+  padding: 0 1rem 1rem;
+  border-top: 1px solid var(--line);
+}
+
+.more__body p {
+  margin: 0.9rem 0 0;
+}
+
+.spec-list {
+  margin: 0.9rem 0 0;
+  border-top: 1px solid var(--line);
+}
+
+.spec-list div {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 0.5rem 0;
+  border-bottom: 1px solid var(--line);
+}
+
+.spec-list dt {
+  font-weight: 600;
+}
+
+.spec-list dd {
+  margin: 0;
+  text-align: right;
+}
+
+.more__note {
+  font-size: 0.875rem;
+  font-style: italic;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .more summary::after {
+    transition: none;
+  }
+}
+
+/* --- Heller Button auf dunklem Band --- */
+.button--light {
+  margin-top: 1rem;
+  background: var(--creme);
+  color: var(--navy);
+  border-color: var(--creme);
+}
+
+.button--light:hover {
+  color: var(--navy);
+}
+
+.band--dark a:focus-visible {
+  outline-color: var(--creme);
+}
+
+/* --- 3 Schritte in der Kaufbox --- */
+.steps {
+  list-style: none;
+  counter-reset: schritt;
+  display: grid;
+  gap: 1rem;
+  margin: 0 0 1.75rem;
+  padding: 1.5rem 0 0;
+  border-top: 1px solid var(--line);
+  text-align: left;
+}
+
+.steps li {
+  counter-increment: schritt;
+  position: relative;
+  padding-left: 3rem;
+  font-size: 0.9375rem;
+  line-height: 1.45;
+}
+
+.steps li::before {
+  content: counter(schritt);
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 2.1rem;
+  height: 2.1rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid var(--gold);
+  border-radius: 50%;
+  font-family: var(--font-serif);
+  font-size: 1.1rem;
+}
+
+.steps strong {
+  display: block;
+}
+
+@media (min-width: 40em) {
+  .steps {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
 /* ---------- Größere Bildschirme ---------- */
 
 @media (min-width: 48em) {
