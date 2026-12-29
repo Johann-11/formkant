@@ -916,35 +916,36 @@ address {
   text-transform: uppercase;
 }
 
-/* --- Aufklappbare Details "Mehr anzeigen" --- */
+/* --- Aufklappbare Details "Welche Messer passen?" (dezent, wie ein kleiner Textlink) --- */
 .more {
-  margin: 1.25rem 0 0;
-  border: 1px solid var(--line);
-  background: var(--paper);
+  margin: 0.5rem 0 0;
 }
 
 .more summary {
+  display: inline-block;
   position: relative;
-  padding: 0.8rem 2.75rem 0.8rem 1rem;
-  font-size: 0.9375rem;
-  font-weight: 600;
+  padding: 0.25rem 0 0.25rem 1.25rem;
+  font-size: 0.875rem;
   cursor: pointer;
   list-style: none;
+  text-decoration: underline;
+  text-decoration-color: var(--line);
+  text-underline-offset: 0.25em;
 }
 
 .more summary::-webkit-details-marker {
   display: none;
 }
 
-/* Plus-Zeichen, wird beim Öffnen zum Minus */
+/* kleines Plus-Zeichen links, wird beim Öffnen zum Minus */
 .more summary::before,
 .more summary::after {
   content: "";
   position: absolute;
-  right: 1rem;
+  left: 0;
   top: 50%;
-  width: 0.875rem;
-  height: 2px;
+  width: 0.625rem;
+  height: 1.5px;
   background: var(--gold);
 }
 
@@ -958,9 +959,7 @@ address {
 }
 
 .more summary:hover {
-  text-decoration: underline;
   text-decoration-color: var(--gold);
-  text-underline-offset: 0.25em;
 }
 
 .more summary:focus-visible {
@@ -969,16 +968,18 @@ address {
 }
 
 .more__body {
-  padding: 0 1rem 1rem;
-  border-top: 1px solid var(--line);
+  margin-top: 0.5rem;
+  padding: 0 0 0.25rem 1rem;
+  border-left: 2px solid var(--line);
+  font-size: 0.9375rem;
 }
 
 .more__body p {
-  margin: 0.9rem 0 0;
+  margin: 0.5rem 0 0;
 }
 
 .spec-list {
-  margin: 0.9rem 0 0;
+  margin: 0.6rem 0 0;
   border-top: 1px solid var(--line);
 }
 
